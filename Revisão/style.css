@@ -1,0 +1,9 @@
+.button {
+    height: 6vh;
+    width: 8vw;
+    background-color: #0064e0;
+    border-radius: 5px;
+    cursor: pointer;
+    border: none;
+    color: white;
+}
